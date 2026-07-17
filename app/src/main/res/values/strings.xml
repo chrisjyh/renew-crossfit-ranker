@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">CrossfitRanker</string>
+    <string name="title_home">Home</string>
+    <string name="title_challenge">Challenge</string>
+    <string name="title_challenge_camera">Challenge Camera</string>
+    <string name="title_mypage">My Page</string>
+    <string name="home_tab01">WOD</string>
+    <string name="home_tab02">FREE</string>
+    <string name="home_tab03">PERSONAL</string>
+    <string name="wod_detail">WOD DETAIL</string>
+    <string name="mypage_dashboard_title">MY PAGE</string>
+    <string name="mypage_lb_kg_title">LB TO KG</string>
+    <string name="mypage_my_rank_title">참여한 와드</string>
+    <string name="mypage_change_code_title">코드 변경</string>
+    <string name="wod_type_amrap">AMRAP</string>
+    <string name="wod_type_emom">EMOM</string>
+    <string name="wod_type_fortime">FORTIME</string>
+
+    <string name="dialog_record_hint">기록을 입력 하세요</string>
+    <string name="tv_dialog_record">기록 작성</string>
+
+    <string name="chip_all">ALL</string>
+    <string name="chip_rxd">RXD</string>
+    <string name="chip_scaled">scaled</string>
+    <string name="chip_man">man</string>
+    <string name="chip_woman">woman</string>
+
+    <string name="lb_lb">LB</string>
+    <string name="lb_kg">KG</string>
+    <string name="lb_code">CODE</string>
+    <string name="lb_user">nickname</string>
+
+    <string name="title_insert_wod_title">와드 등록</string>
+    <string name="insert_wod_type_hint">와드 타입</string>
+    <string name="insert_wod_timecap_hint">time cap</string>
+    <string name="insert_wod_title_hint">와드 제목</string>
+    <string name="insert_wod_hint">와드 내용</string>
+
+    <string name="btn_change_code">CHANGE</string>
+    <string name="btn_record">RECORD</string>
+    <string name="btn_insert_record">SUBMIT</string>
+    <string name="btn_description">ENROLL WOD</string>
+    <string name="btn_squat_challenge_start">START</string>
+
+    <string name="sample_record">등수 : 1st \n 점수 : 2000</string>
+    <string name="sample_wod_title">24.03.08 CROSSFIT WOD</string>
+    <string name="sample_wod">As many rounds and reps as possible in 20 minutes of:/n 300-meter row/n 10 deadlifts/n 50 double-unders/n /n/n Post rounds and reps completed to comments and submit your results as part of the 2024 CrossFit Open/n ♀ 125 lb/n ♂ 185 lb</string>
+    <string name="sample_ranking_item_title">주은호</string>
+    <string name="sample_ranking_record">점수 : 2000</string>
+    <string name="sample_ranking_grade">1st</string>
+    <string name="sample_description_squat">SQUAT</string>
+    <string name="sample_challenge_item_title">SQUAT 1MIN</string>
+    <string name="sample_challenge_item_content">1분동안 최대한 많은 스쿼트를 수행</string>
+    <string name="sample_challenge_item_record">등수 : 1st \n 기록 : 11 개</string>
+
+    <string name="toast_wod_record_dialog_empty">기록을 입력 하세요.</string>
+    <string name="toast_wod_record_dialog_fail">입력 실패 \n 나중에 다시 시도해 주세요.</string>
+    <string name="toast_enroll_success">입력 완료</string>
+
+    <string name="toast_camera_fail">카메라 전환 실패</string>
+
+    <string name="btn_switch_camera">전환</string>
+    <string name="squat_count_guide">화면에 왼쪽모습이 가장 인식이 잘됨</string>
+    <string name="camera_permission_required">카메라 권한이 필요합니다.</string>
+
+</resources>
