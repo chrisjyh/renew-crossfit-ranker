@@ -12,11 +12,11 @@ plugins {
 }
 
 android {
-    namespace = "com.eunho.crossfitranker"
+    namespace = "com.eunho.workoutranker"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.eunho.crossfitranker"
+        applicationId = "com.eunho.workoutranker"
         minSdk = 24
         targetSdk = 34
         versionCode = 1

@@ -13,6 +13,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "CrossfitRanker"
+rootProject.name = "WorkOutRanker"
 include(":app")
  
