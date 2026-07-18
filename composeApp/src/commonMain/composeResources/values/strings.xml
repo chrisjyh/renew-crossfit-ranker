@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">CrossfitRanker</string>
+
+    <string name="title_dashboard">대시보드</string>
+    <string name="title_workout">운동</string>
+    <string name="title_mypage">My Page</string>
+
+    <string name="exercise_squat">스쿼트</string>
+    <string name="exercise_push_up">푸시업</string>
+    <string name="exercise_pull_up">풀업</string>
+    <string name="exercise_lunge">런지</string>
+    <string name="exercise_plank">플랭크</string>
+
+    <string name="btn_start_workout">운동 시작</string>
+    <string name="btn_finish_workout">종료</string>
+
+    <string name="goal_label">목표</string>
+    <string name="goal_none">목표 없음</string>
+    <string name="goal_dialog_title">목표 설정</string>
+    <string name="goal_hint_reps">목표 횟수</string>
+    <string name="goal_hint_seconds">목표 초</string>
+    <string name="goal_achieved">목표 달성!</string>
+    <string name="btn_save">저장</string>
+    <string name="btn_delete">삭제</string>
+    <string name="btn_cancel">취소</string>
+
+    <string name="dashboard_recent_title">최근 운동</string>
+    <string name="dashboard_total_reps">총 횟수</string>
+    <string name="dashboard_best_reps">최고 기록</string>
+    <string name="dashboard_total_hold">총 유지</string>
+    <string name="dashboard_best_hold">최고 유지</string>
+    <string name="dashboard_last_workout">마지막 운동</string>
+    <string name="dashboard_empty">아직 운동 기록이 없습니다</string>
+
+    <string name="workout_saved">저장됨</string>
+    <string name="workout_guide_no_pose">자세가 인식되지 않아요</string>
+    <string name="workout_guide_go_down">천천히 내려가세요</string>
+    <string name="workout_guide_go_up">좋아요! 올라오세요</string>
+    <string name="workout_guide_pull_up">당겨 올라가세요</string>
+    <string name="workout_guide_pull_down">천천히 내려가세요</string>
+    <string name="workout_guide_hold_ready">플랭크 자세를 잡으세요</string>
+    <string name="workout_guide_holding">좋아요! 유지하세요</string>
+    <string name="workout_guide_deeper">조금만 더 깊이!</string>
+    <string name="workout_positioning">전신이 보이도록 화면에서 물러나세요</string>
+    <string name="camera_not_supported">이 기기에서는 카메라 운동 측정을 지원하지 않습니다.</string>
+    <string name="camera_permission_required">카메라 권한이 필요합니다.</string>
+    <string name="btn_switch_camera">전환</string>
+    <string name="toast_camera_fail">카메라 전환 실패</string>
+
+    <string name="mypage_dashboard_title">MY PAGE</string>
+    <string name="mypage_lb_kg_title">LB TO KG</string>
+    <string name="mypage_change_code_title">코드 변경</string>
+    <string name="lb_lb">LB</string>
+    <string name="lb_kg">KG</string>
+    <string name="lb_code">CODE</string>
+    <string name="lb_user">nickname</string>
+    <string name="btn_change_code">CHANGE</string>
+</resources>

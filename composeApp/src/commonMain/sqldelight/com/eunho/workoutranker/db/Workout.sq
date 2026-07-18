@@ -1,0 +1,39 @@
+CREATE TABLE exercise_goal (
+    exercise_type TEXT NOT NULL PRIMARY KEY,
+    target_value INTEGER NOT NULL
+);
+
+CREATE TABLE workout_session (
+    session_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    exercise_type TEXT NOT NULL,
+    reps INTEGER NOT NULL DEFAULT 0,
+    duration_seconds INTEGER NOT NULL DEFAULT 0,
+    reg_date TEXT NOT NULL DEFAULT ''
+);
+
+insertSession:
+INSERT INTO workout_session (exercise_type, reps, duration_seconds, reg_date)
+VALUES (?, ?, ?, ?);
+
+selectRecentSessions:
+SELECT * FROM workout_session
+ORDER BY session_id DESC
+LIMIT :limit;
+
+selectSummaries:
+SELECT exercise_type,
+       SUM(reps) AS total_reps,
+       MAX(reps) AS best_reps,
+       MAX(reg_date) AS last_date
+FROM workout_session
+GROUP BY exercise_type;
+
+upsertGoal:
+INSERT OR REPLACE INTO exercise_goal (exercise_type, target_value)
+VALUES (?, ?);
+
+selectGoals:
+SELECT * FROM exercise_goal;
+
+deleteGoal:
+DELETE FROM exercise_goal WHERE exercise_type = ?;

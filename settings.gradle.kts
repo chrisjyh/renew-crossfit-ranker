@@ -14,5 +14,5 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "WorkOutRanker"
-include(":app")
+include(":composeApp")
  

@@ -1,0 +1,4 @@
+CREATE TABLE exercise_goal (
+    exercise_type TEXT NOT NULL PRIMARY KEY,
+    target_value INTEGER NOT NULL
+);
